@@ -1,0 +1,14 @@
+diff --git a/app/example.py b/app/example.py
+index e69de29..b6fc4c3 100644
+--- a/app/example.py
++++ b/app/example.py
+@@ -0,0 +1,15 @@
++def divide(a, b):
++    return a / b
++
++def process_items(items):
++    result = []
++    for i in range(len(items)):
++        for j in range(len(items)):
++            result.append(items[i] * items[j])
++    return result
